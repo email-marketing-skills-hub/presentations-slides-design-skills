@@ -1,0 +1,30 @@
+{
+  "name": "presentations-slides-design-skills",
+  "displayName": "Presentations & Slides Design - Automations.app",
+  "version": "1.0.0",
+  "description": "23 original presentation design skills for PowerPoint, Google Slides and other decks: story structure, slide layouts, typography, visual systems, charts, accessible design, investor and sales decks, marketing strategy, research, speaking notes, redesign and export QA.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/presentations-slides-design-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "presentations",
+    "slides",
+    "PowerPoint",
+    "Google Slides",
+    "slide design",
+    "presentation design",
+    "pitch deck",
+    "storytelling",
+    "deck design",
+    "data storytelling",
+    "charts",
+    "speaker notes",
+    "accessibility",
+    "agent skills"
+  ]
+}
